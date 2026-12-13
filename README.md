@@ -10,7 +10,6 @@ This project was developed using the following technologies:
 - **JavaScript** ✨
 - **HTML** 🏗️
 - **CSS** 🎨
-- **Tailwind CSS** 💨
 
 ## 📌 Features
 - Display of personal and professional information
@@ -21,12 +20,12 @@ This project was developed using the following technologies:
 
 1. Clone this repository:
    ```sh
-   git clone https://github.com/yourusername/repository-name.git
+   git clone https://github.com/LougonVitor/web-portfolio.git
    ```
 
 2. Navigate to the project folder:
    ```sh
-   cd repository-name
+   cd web-portfolio
    ```
 
 3. Install dependencies:
@@ -51,6 +50,10 @@ This project was developed using the following technologies:
    ```
    http://localhost:5173
    ```
+
+## 📷 Home Page
+
+![Home](docs/images/home.jpg)
 
 ## 🎨 Demo and Figma
 ![alt text](./public/image-readme.png)
